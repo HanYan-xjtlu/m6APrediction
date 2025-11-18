@@ -1,0 +1,17 @@
+Package: m6APrediction
+Type: Package
+Title: Prediction of m6A RNA Modification Using Machine Learning Models
+Version: 1.0.0
+Author: Han Yan
+Maintainer: Han Yan <Han.Yan23@xjtlu.edu.cn>
+Description: Provides functions for predicting N6-methyladenosine (m6A)
+    RNA modification sites using a trained random forest model. Includes
+    utilities for encoding DNA 5-mer sequences and generating predictions
+    for single or multiple samples.
+Depends:
+    R (>= 3.5.0),
+    randomForest
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
